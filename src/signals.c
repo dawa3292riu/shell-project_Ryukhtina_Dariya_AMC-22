@@ -8,7 +8,7 @@ void signals_init(int interactive) {
     if (interactive) {
         // Игнорируем всё, что прилетает с терминала.
         signal(SIGINT, SIG_IGN);    // Ctrl-C
-        signal(SIGQUIT, SIG_IGN);   // Ctrl-\
+        signal(SIGQUIT, SIG_IGN);   // Ctrl-'\'
         signal(SIGTSTP, SIG_IGN);   // Ctrl-Z
         signal(SIGTTIN, SIG_IGN);   // фоновое чтение с терминала
         // SIGTTOU особенно важен, иначе tcsetpgrp остановит сам шелл.
