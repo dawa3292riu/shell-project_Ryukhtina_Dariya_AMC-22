@@ -2,3 +2,4 @@ mysh
 *.o
 src/*.o
 *.d
+*.gch
